@@ -1,0 +1,21 @@
+# 민감정보 - 절대 커밋 금지
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# 런타임 산출물 (백업/로그/임시)
+data/backup/*.xlsx
+data/logs/*.log
+data/temp/*
+!data/temp/.gitkeep
+
+# NSM 대용량 export/산출물 (사내 고객정보, 저장소 제외)
+data/input/nsm_uploaded.xlsx
+data/input/nsm_customers*.xlsx
+data/output/NSM_*.xlsx
+data/output/nsm_customers*.xlsx
